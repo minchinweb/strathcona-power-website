@@ -2,8 +2,13 @@
 # -*- coding: utf-8 -*- #
 
 from datetime import date
+from pathlib import Path
+import sys
 
 from minchin.pelican.plugins import autoloader
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from rate_catalog import RATE_CATALOG, RATE_GROUPS
 
 AUTHOR = "Strathcona Power Ltd"
 SITENAME = "Strathcona Power"
@@ -147,6 +152,7 @@ DISPLAY_PAGES_ON_MENU = False
 MENUITEMS = (
     ("Electricity", _FOOTER_SITEURL + "/electricity/", None),
     ("Natural Gas", _FOOTER_SITEURL + "/natural-gas/", None),
+    ("All Rates", _FOOTER_SITEURL + "/rates/", None),
     ("Solar", _FOOTER_SITEURL + "/solar/", None),
     ("Generation", _FOOTER_SITEURL + "/behind-the-fence-generation/", None),
     ("Contact Us", _FOOTER_SITEURL + "/contact-us/", None),
@@ -224,6 +230,7 @@ PYGMENTS_STYLE = "friendly"
 DISPLAY_BREADCRUMBS = False
 FAVICON = "favicon.ico"
 BOOTSTRAP_THEME = "strathcona"
+THEME_TEMPLATES_OVERRIDES = ["templates"]
 USE_OPEN_GRAPH = True
 # CUSTOM_CSS = 'css/strathcona-power.css'
 DOCUTIL_CSS = False

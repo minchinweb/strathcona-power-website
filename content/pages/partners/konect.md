@@ -3,19 +3,12 @@ slug: konect
 status: hidden
 updated: 2023-03-16 15:25:19
 template: strathcona/dual_pricing
+el_rate_id: konect_electricity_fixed
+ng_rate_id: konect_natural_gas_fixed
 el_fixed_price: True
-el_price: 13.45
-el_admin_fee: 5.49
-el_site_fee: 0.32
-el_term: 5
 el_call_to_action: Go Fixed!
 el_call_to_action_url: https://billhub.ca/signup/konect
 ng_fixed_price: True
-ng_price: 7.37
-ng_admin_fee: 5.49
-ng_site_fee: 0.05
-ng_term: 5
-ng_exit_fee: 250
 ng_call_to_action: Go Fixed!
 ng_call_to_action_url: https://billhub.ca/signup/konect
 summary: Konect has partnered with Strathcona Power to offer dedicated rates for small commercial and residential customers.

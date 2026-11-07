@@ -2,12 +2,10 @@ title: Floating Natural Gas
 date: 2023-02-28 17:55
 modified: 2026-02-04 11:02
 template: strathcona/pricing
+rate_id: natural_gas_floating
 url: natural-gas/floating/
 save_as: natural-gas/floating/index.html
 natural_gas: True
-floating_price: True
-admin_fee: 10.99
-price: 0.89
 call_to_action: Sign Up!
 call_to_action_url: https://billhub.ca/signup/strathconapower
 summary: This is our recommend rate!

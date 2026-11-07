@@ -2,13 +2,10 @@ title: Fixed Electricity (3 year)
 date: 2025-01-06 18:34
 modified: 2026-10-30 14:09
 template: strathcona/pricing
+rate_id: electricity_fixed_3_year
 url: electricity/fixed/3-year/
 save_as: electricity/fixed/3-year/index.html
 electricity: True
-fixed_price: True
-admin_fee: 19.99
-price: 8.39
-term: 3
 call_to_action: Sign Up!
 call_to_action_url: https://billhub.ca/signup/strathconapower
 summary:

@@ -2,13 +2,10 @@ title: Fixed Electricity (5 year)
 date: 2023-02-28 17:55
 modified: 2026-10-30 14:09
 template: strathcona/pricing
+rate_id: electricity_fixed_5_year
 url: electricity/fixed/5-year/
 save_as: electricity/fixed/5-year/index.html
 electricity: True
-fixed_price: True
-admin_fee: 19.99
-price: 9.49
-term: 5
 call_to_action: Sign Up!
 call_to_action_url: https://billhub.ca/signup/strathconapower
 summary:

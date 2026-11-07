@@ -2,14 +2,10 @@ title: Fixed Natural Gas (5 year)
 date: 2023-02-28 17:55
 modified: 2026-10-30 14:10
 template: strathcona/pricing
+rate_id: natural_gas_fixed_5_year
 url: natural-gas/fixed/5-year/
 save_as: natural-gas/fixed/5-year/index.html
 natural_gas: True
-fixed_price: True
-admin_fee: 13.99
-price: 3.49
-exit_fee: 250
-term: 5
 call_to_action: Sign Up!
 call_to_action_url: https://billhub.ca/signup/strathconapower
 summary:

@@ -1,0 +1,39 @@
+{% extends "!theme/page.html" %}
+
+{% block content %}
+    <section id="content" class="body">
+        <header class="entry-header">
+            <h1 class="entry-title">{{ page.title }}</h1>
+        </header>
+        <div class="entry-content">
+            {{ page.content }}
+            {% for group_key, group_label in RATE_GROUPS %}
+                {% set rates = RATE_CATALOG.values() | selectattr("show_on_all_rates") | selectattr("group", "equalto", group_key) | list %}
+                {% if rates %}
+                    <h2>{{ group_label }}</h2>
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Rate</th>
+                                    <th scope="col">Term</th>
+                                    <th scope="col">Price</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for rate in rates %}
+                                    <tr>
+                                        <th scope="row"><a href="{{ SITE_ROOT_URL }}{{ rate.url }}">{{ rate.title }}</a></th>
+                                        <td>{{ rate.term_label }}</td>
+                                        <td>{{ rate.price_prefix }}{{ rate.price }}{{ rate.price_suffix }}{{ rate.unit }}</td>
+                                    </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                {% endif %}
+            {% endfor %}
+            <p>See each rate page for applicable fees, eligibility, and terms.</p>
+        </div>
+    </section>
+{% endblock %}

@@ -1,0 +1,43 @@
+{% extends "!theme/page.html" %}
+
+{% block content %}
+    {% set rate = RATE_CATALOG[page.rate_id] %}
+    {% set content_parts = page.content.split("<!-- RATE_CARD -->", 1) %}
+    <section id="content" class="body">
+        {% if page.image %}
+            <img class="featured-image image-process-article-feature" src="{{ SITEURL }}/{{ page.image|urlencode }}" alt="{{ page.title|striptags }}">
+        {% endif %}
+        <header class="entry-header">
+            <h1 class="entry-title">{{ page.title }}</h1>
+        </header>
+        {% import 'includes/translations.html' as translations with context %}
+        {{ translations.translations_for(page) }}
+        <div class="entry-content">
+            {{ content_parts[0] | safe }}
+            <section class="pricing py-5">
+                <div class="not-container">
+                    <div class="row">
+                        <div class="col-lg-4 col-lg-offset-4">
+                            <div class="panel panel-primary card mb-5 mb-lg-0">
+                                <div class="panel-heading card-body">
+                                    <h5 class="panel-title card-title text-muted text-uppercase text-center"></h5>
+                                    <h6 class="panel-title card-price text-center">{{ rate.price }} &cent;<span class="period">/kWh</span></h6>
+                                </div>
+                                <div class="panel-body">
+                                    <ul class="fa-ul">
+                                        <li><span class="fa-li"><i class="fa fa-check"></i></span>Rate good forever</li>
+                                        <li class="text-muted"><span class="fa-li"><i class="fa fa-hand-o-right"></i></span>No additional fees</li>
+                                    </ul>
+                                    <div class="d-grid text-center">
+                                        <a class="btn btn-primary text-uppercase" href="https://billhub.ca/signup/strathconapower">Go Solar!</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            {{ content_parts[1] | safe }}
+        </div>
+    </section>
+{% endblock %}

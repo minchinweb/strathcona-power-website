@@ -2,12 +2,10 @@ title: Floating Electricity
 date: 2023-02-28 17:55
 modified: 2026-05-19 18:23
 template: strathcona/pricing
+rate_id: electricity_floating
 url: electricity/floating/
 save_as: electricity/floating/index.html
 electricity: True
-floating_price: True
-admin_fee: 10.99
-price: 1
 call_to_action: Sign Up!
 call_to_action_url: https://billhub.ca/signup/strathconapower
 summary: This is our recommend rate!
