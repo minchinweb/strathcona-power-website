@@ -4,10 +4,11 @@ Update prices here. The rate pages and the All Rates page read from this catalog
 """
 
 from datetime import datetime
+from decimal import Decimal
 
 # Last time the catalog as a whole changed. Rate pages show this as "Last Updated"
 # unless the rate has its own "modified" value below.
-CATALOG_MODIFIED = datetime(2026, 10, 30, 14, 10)
+CATALOG_MODIFIED = datetime(2026, 12, 2, 19, 28)
 
 RATE_CATALOG = {
     "electricity_floating": {
@@ -29,7 +30,7 @@ RATE_CATALOG = {
     "electricity_fixed_1_year": {
         "title": "Fixed Electricity (1 year)",
         "group": "electricity",
-        "price": 6.99,
+        "price": 7.44,
         "price_prefix": "",
         "price_suffix": " ¢",
         "unit": "/kWh",
@@ -45,7 +46,7 @@ RATE_CATALOG = {
     "electricity_fixed_2_year": {
         "title": "Fixed Electricity (2 year)",
         "group": "electricity",
-        "price": 7.67,
+        "price": 8.18,
         "price_prefix": "",
         "price_suffix": " ¢",
         "unit": "/kWh",
@@ -61,7 +62,7 @@ RATE_CATALOG = {
     "electricity_fixed_3_year": {
         "title": "Fixed Electricity (3 year)",
         "group": "electricity",
-        "price": 8.39,
+        "price": 9.39,
         "price_prefix": "",
         "price_suffix": " ¢",
         "unit": "/kWh",
@@ -77,7 +78,7 @@ RATE_CATALOG = {
     "electricity_fixed_5_year": {
         "title": "Fixed Electricity (5 year)",
         "group": "electricity",
-        "price": 9.49,
+        "price": 10.55,
         "price_prefix": "",
         "price_suffix": " ¢",
         "unit": "/kWh",
@@ -109,7 +110,7 @@ RATE_CATALOG = {
     "natural_gas_fixed_1_year": {
         "title": "Fixed Natural Gas (1 year)",
         "group": "natural_gas",
-        "price": 2.99,
+        "price": Decimal("3.20"),
         "price_prefix": "$",
         "price_suffix": "",
         "unit": "/GJ",
@@ -125,7 +126,7 @@ RATE_CATALOG = {
     "natural_gas_fixed_2_year": {
         "title": "Fixed Natural Gas (2 year)",
         "group": "natural_gas",
-        "price": 3.29,
+        "price": 3.45,
         "price_prefix": "$",
         "price_suffix": "",
         "unit": "/GJ",
@@ -141,7 +142,7 @@ RATE_CATALOG = {
     "natural_gas_fixed_3_year": {
         "title": "Fixed Natural Gas (3 year)",
         "group": "natural_gas",
-        "price": 3.39,
+        "price": 3.52,
         "price_prefix": "$",
         "price_suffix": "",
         "unit": "/GJ",
@@ -157,7 +158,7 @@ RATE_CATALOG = {
     "natural_gas_fixed_5_year": {
         "title": "Fixed Natural Gas (5 year)",
         "group": "natural_gas",
-        "price": 3.49,
+        "price": 3.68,
         "price_prefix": "$",
         "price_suffix": "",
         "unit": "/GJ",

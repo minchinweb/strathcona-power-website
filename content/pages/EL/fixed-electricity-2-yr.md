@@ -1,6 +1,5 @@
 title: Fixed Electricity (2 year)
 date: 2025-10-02 18:16
-modified: 2026-10-30 14:08
 template: strathcona/pricing
 rate_id: electricity_fixed_2_year
 url: electricity/fixed/2-year/

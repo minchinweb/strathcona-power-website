@@ -1,6 +1,5 @@
 title: Fixed Electricity (1 year)
 date: 2024-08-30 17:38
-modified: 2026-06-12 14:44
 template: strathcona/pricing
 rate_id: electricity_fixed_1_year
 url: electricity/fixed/1-year/

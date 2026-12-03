@@ -1,6 +1,5 @@
 title: Fixed Electricity (3 year)
 date: 2025-01-06 18:34
-modified: 2026-10-30 14:09
 template: strathcona/pricing
 rate_id: electricity_fixed_3_year
 url: electricity/fixed/3-year/

@@ -1,6 +1,5 @@
 title: Fixed Natural Gas (3 year)
 date: 2025-01-06 18:38
-modified: 2026-10-30 14:10
 template: strathcona/pricing
 rate_id: natural_gas_fixed_3_year
 url: natural-gas/fixed/3-year/

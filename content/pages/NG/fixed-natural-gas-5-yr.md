@@ -1,6 +1,5 @@
 title: Fixed Natural Gas (5 year)
 date: 2023-02-28 17:55
-modified: 2026-10-30 14:10
 template: strathcona/pricing
 rate_id: natural_gas_fixed_5_year
 url: natural-gas/fixed/5-year/
