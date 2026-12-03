@@ -3,6 +3,12 @@
 Update prices here. The rate pages and the All Rates page read from this catalog.
 """
 
+from datetime import datetime
+
+# Last time the catalog as a whole changed. Rate pages show this as "Last Updated"
+# unless the rate has its own "modified" value below.
+CATALOG_MODIFIED = datetime(2026, 10, 30, 14, 10)
+
 RATE_CATALOG = {
     "electricity_floating": {
         "title": "Floating Electricity",

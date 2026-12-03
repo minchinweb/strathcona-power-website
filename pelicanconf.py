@@ -6,9 +6,11 @@ from pathlib import Path
 import sys
 
 from minchin.pelican.plugins import autoloader
+from pelican import signals
+from pelican.utils import set_date_tzinfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rate_catalog import RATE_CATALOG, RATE_GROUPS
+from rate_catalog import CATALOG_MODIFIED, RATE_CATALOG, RATE_GROUPS
 
 AUTHOR = "Strathcona Power Ltd"
 SITENAME = "Strathcona Power"
@@ -20,6 +22,27 @@ _EXCLUDES = [
 ]
 
 TIMEZONE = "America/Edmonton"
+
+
+def _rate_modified(content):
+    """Set a rate page's modified date from rate_catalog.py.
+
+    Preference: the rate's own "modified", then CATALOG_MODIFIED. Pages with no
+    rate in the catalog keep the modified date from their markdown source.
+    """
+    rate_ids = [
+        getattr(content, key)
+        for key in ("rate_id", "el_rate_id", "ng_rate_id")
+        if getattr(content, key, None) in RATE_CATALOG
+    ]
+    dates = [RATE_CATALOG[rid].get("modified") or CATALOG_MODIFIED for rid in rate_ids]
+    if not dates:
+        return
+    content.modified = set_date_tzinfo(max(dates), TIMEZONE)
+    content.locale_modified = content.modified.strftime(content.date_format)
+
+
+signals.content_object_init.connect(_rate_modified)
 
 DEFAULT_LANG = "en"
 
